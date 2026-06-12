@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  @apply font-sans;
+}
+
+h1,
+h2,
+h3,
+.prose h1,
+.prose h2,
+.prose h3,
+.prose h4 {
+  @apply font-heading;
+}
+
+.bg-app {
+  background-color: #f8fafc;
+}
+
+.bg-app-dark {
+  background-color: #020617;
+}
+
+::selection {
+  background: rgba(37, 99, 235, 0.2);
+}
+
+.article-prose > p:first-of-type::first-letter {
+  float: left;
+  margin-right: 0.45rem;
+  @apply font-heading;
+  font-size: 3.1rem;
+  font-weight: 700;
+  line-height: 0.9;
+}
+
+.article-prose > p {
+  line-height: 1.95;
+}
